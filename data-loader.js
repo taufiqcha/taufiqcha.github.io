@@ -1,68 +1,97 @@
-function renderPubItem(row) {
-  const doi = row.DOI ? row.DOI.trim() : "";
-  const doiLink = doi
-    ? ` &middot; DOI: <a href="https://doi.org/${escapeHtml(doi)}" target="_blank" rel="noopener">${escapeHtml(doi)}</a>`
-    : "";
+function tombolPublikasi(row) {
+  const doi = (row.DOI || "").trim();
   const file = (row.File || row.file || "").trim();
-  const fileLink = file
-    ? ` <a href="${escapeHtml(file)}" target="_blank" rel="noopener" class="pub-pdf">PDF</a>`
-    : "";
-  return `<li>
-    <span class="pub-year">${escapeHtml(row.Tahun)}</span>
-    <span class="pub-title">${escapeHtml(row.Judul)}</span>
-    <span class="pub-venue">${escapeHtml(row.Venue)}${doiLink}${fileLink}</span>
+  const tombol = [];
+  if (doi) tombol.push(`<a class="pill" href="https://doi.org/${escapeHtml(doi)}" target="_blank" rel="noopener" title="DOI ${escapeHtml(doi)}">DOI</a>`);
+  if (file) tombol.push(`<a class="pill pill-solid" href="${escapeHtml(file)}" target="_blank" rel="noopener">PDF</a>`);
+  return tombol.join("");
+}
+
+function barisPublikasi(row, i, daftar, denganJenis) {
+  const ulang = i > 0 && daftar[i - 1].Tahun === row.Tahun ? " ulang" : "";
+  const meta = (denganJenis ? row.Jenis + " \u00b7 " : "") + row.Venue;
+  return `<li class="row">
+    <span class="row-year${ulang}">${escapeHtml(row.Tahun)}</span>
+    <div><h3 class="row-title">${escapeHtml(row.Judul)}</h3><p class="row-meta">${escapeHtml(meta)}</p></div>
+    <div class="row-actions">${tombolPublikasi(row)}</div>
   </li>`;
 }
 
+function batasi(wadah, batas, label) {
+  const anak = [...wadah.children];
+  if (anak.length <= batas) return;
+  const sisa = anak.slice(batas);
+  sisa.forEach(el => { el.hidden = true; });
+  const tombol = document.createElement("button");
+  const teksBuka = `Tampilkan semua ${label} (${anak.length})`;
+  tombol.type = "button";
+  tombol.className = "more";
+  tombol.textContent = teksBuka;
+  tombol.setAttribute("aria-expanded", "false");
+  tombol.addEventListener("click", () => {
+    const terbuka = tombol.getAttribute("aria-expanded") === "true";
+    sisa.forEach(el => { el.hidden = terbuka; });
+    tombol.setAttribute("aria-expanded", String(!terbuka));
+    tombol.textContent = terbuka ? teksBuka : "Tampilkan lebih sedikit";
+  });
+  wadah.after(tombol);
+}
+
 function loadPublikasi() {
-  const utamaEl = document.getElementById("pub-list-utama");
-  const lainnyaWrap = document.getElementById("pub-list-lainnya-wrap");
-  const lainnyaEl = document.getElementById("pub-list-lainnya");
-  const summaryEl = document.getElementById("pub-lainnya-summary");
+  const daftarEl = document.getElementById("pub-list");
+  const tombolSaring = [...document.querySelectorAll("#pub-saring .tab")];
 
-  fetch(SHEETS_CONFIG.publikasi)
-    .then(res => {
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      return res.text();
-    })
-    .then(text => {
-      const rows = parseCSV(text).sort((a, b) => (b.Tahun || "").localeCompare(a.Tahun || ""));
-      const utama = rows.filter(r => (r.Utama || "").toLowerCase().startsWith("y"));
-      const lainnya = rows.filter(r => !(r.Utama || "").toLowerCase().startsWith("y"));
+  ambilCSV(SHEETS_CONFIG.publikasi)
+    .then(semua => {
+      const rows = semua.sort((a, b) => (b.Tahun || "").localeCompare(a.Tahun || ""));
+      const jenis = awalan => rows.filter(r => (r.Jenis || "").toLowerCase().startsWith(awalan));
+      const kelompok = {
+        sorotan: rows.filter(r => (r.Utama || "").toLowerCase().startsWith("y")),
+        jurnal: jenis("j"),
+        konferensi: jenis("k"),
+        semua: rows
+      };
 
-      const jurnal = utama.filter(r => (r.Jenis || "").toLowerCase().startsWith("j"));
-      const konferensi = utama.filter(r => !(r.Jenis || "").toLowerCase().startsWith("j"));
+      const tampil = kunci => {
+        const daftar = kelompok[kunci];
+        if (kunci === "sorotan") {
+          daftarEl.innerHTML = ["Jurnal", "Konferensi"].map(nama => {
+            const bagian = daftar.filter(r => r.Jenis === nama);
+            return bagian.length
+              ? `<li class="row-group">${nama}</li>` + bagian.map((r, i) => barisPublikasi(r, i, bagian, false)).join("")
+              : "";
+          }).join("");
+        } else {
+          daftarEl.innerHTML = daftar.map((r, i) => barisPublikasi(r, i, daftar, kunci === "semua")).join("");
+        }
+        tombolSaring.forEach(t => {
+          const aktif = t.dataset.saring === kunci;
+          t.setAttribute("aria-pressed", String(aktif));
+        });
+      };
 
-      const grup = (label, daftar) => daftar.length
-        ? `<li class="pub-group">${label}</li>` + daftar.map(renderPubItem).join("")
-        : "";
-
-      utamaEl.innerHTML = utama.length
-        ? grup("Jurnal", jurnal) + grup("Konferensi", konferensi)
-        : `<li class="data-loading">Belum ada data publikasi.</li>`;
-
-      if (lainnya.length) {
-        lainnyaEl.innerHTML = lainnya.map(renderPubItem).join("");
-        const berkas = lainnya.filter(r => (r.File || r.file || "").trim()).length;
-        summaryEl.textContent = berkas
-          ? `Publikasi lainnya (${lainnya.length}, ${berkas} dengan PDF)`
-          : `Publikasi lainnya (${lainnya.length})`;
-        lainnyaWrap.style.display = "";
-      }
+      tombolSaring.forEach(t => {
+        t.textContent += ` (${kelompok[t.dataset.saring].length})`;
+        t.addEventListener("click", () => tampil(t.dataset.saring));
+      });
+      document.getElementById("stat-pub").textContent = rows.length;
+      tampil("sorotan");
     })
     .catch(err => {
-      utamaEl.innerHTML = `<li class="data-loading">Gagal memuat data publikasi. Cek koneksi atau URL sheet.</li>`;
+      daftarEl.innerHTML = `<li class="loading">Gagal memuat data publikasi.</li>`;
       console.error("Gagal memuat publikasi:", err);
     });
 }
 
 function renderPortfolioCard(row) {
-  return `<div class="portfolio-card">
-    <div class="portfolio-thumb"><img src="${escapeHtml(row.Gambar)}" alt="${escapeHtml(row.Judul)}" loading="lazy"></div>
-    <h3>${escapeHtml(row.Judul)}</h3>
-    <p>${escapeHtml(row.Deskripsi)}</p>
-    <a href="${escapeHtml(row.Link)}" target="_blank" rel="noopener" class="link">Lihat detail &rarr;</a>
-  </div>`;
+  return `<article class="card">
+    <div class="card-img"><img src="${escapeHtml(row.Gambar)}" alt="" loading="lazy"></div>
+    <div class="card-body">
+      <h3>${escapeHtml(row.Judul)}</h3>
+      <p>${escapeHtml(row.Deskripsi)}</p>
+      <a href="${escapeHtml(row.Link)}" target="_blank" rel="noopener">Lihat liputan &rarr;</a>
+    </div>
+  </article>`;
 }
 
 function loadPortofolio() {
@@ -71,21 +100,42 @@ function loadPortofolio() {
   muatPortofolio()
     .then(rows => {
       gridEl.innerHTML = rows.length
-        ? rows.slice(0, 6).map(renderPortfolioCard).join("")
-        : `<p class="data-loading">Belum ada data portofolio.</p>`;
-
-      const lainnya = rows.slice(6);
-      if (lainnya.length) {
-        document.getElementById("portfolio-grid-lainnya").innerHTML = lainnya.map(renderPortfolioCard).join("");
-        document.getElementById("portfolio-lainnya-summary").textContent = `Kegiatan lainnya (${lainnya.length})`;
-        document.getElementById("portfolio-lainnya-wrap").style.display = "";
-      }
+        ? rows.map(renderPortfolioCard).join("")
+        : `<p class="loading">Belum ada data kegiatan.</p>`;
+      batasi(gridEl, 6, "kegiatan");
     })
     .catch(err => {
-      gridEl.innerHTML = `<p class="data-loading">Gagal memuat portofolio. Cek koneksi atau URL sheet.</p>`;
+      gridEl.innerHTML = `<p class="loading">Gagal memuat kegiatan.</p>`;
       console.error("Gagal memuat portofolio:", err);
     });
 }
+
+document.querySelectorAll("[data-batas]").forEach(w => batasi(w, Number(w.dataset.batas), w.dataset.label));
+
+document.querySelectorAll('[role="tablist"]').forEach(daftar => {
+  const tab = [...daftar.querySelectorAll('[role="tab"]')];
+  tab.forEach(t => t.addEventListener("click", () => {
+    tab.forEach(x => {
+      const aktif = x === t;
+      x.setAttribute("aria-selected", String(aktif));
+      document.getElementById(x.getAttribute("aria-controls")).hidden = !aktif;
+    });
+  }));
+});
+
+const tautanNav = [...document.querySelectorAll(".nav-links a")];
+const bagianNav = tautanNav.map(a => document.querySelector(a.hash));
+
+function tandaiNav() {
+  const diDasar = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+  let aktif = bagianNav[0];
+  bagianNav.forEach(b => { if (b.getBoundingClientRect().top <= innerHeight * 0.35) aktif = b; });
+  if (diDasar) aktif = bagianNav[bagianNav.length - 1];
+  tautanNav.forEach(a => a.classList.toggle("aktif", a.hash === "#" + aktif.id));
+}
+
+addEventListener("scroll", tandaiNav, { passive: true });
+tandaiNav();
 
 loadPublikasi();
 loadPortofolio();
