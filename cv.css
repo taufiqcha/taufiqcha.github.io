@@ -293,6 +293,10 @@ body:not(.versi-kegiatan) .cv-only-kegiatan { display: none; }
 .rh-t-penelitian th:nth-child(3) { width: 13%; }
 .rh-t-penelitian th:nth-child(4) { width: 22%; }
 
+.rh-t-abmas th:nth-child(1) { width: 7%; }
+.rh-t-abmas th:nth-child(2) { width: 53%; }
+.rh-t-abmas th:nth-child(3) { width: 13%; }
+
 .rh-t-jurnal th:nth-child(1) { width: 7%; }
 .rh-t-jurnal th:nth-child(2) { width: 66%; }
 
@@ -342,5 +346,8 @@ body:not(.versi-kegiatan) .cv-only-kegiatan { display: none; }
   .cv-subhead { break-after: avoid; margin: 2mm 0 0.9mm; }
   .cv-entry { margin-bottom: 1.5mm; }
   .cv-cols { columns: 3; column-gap: 5mm; }
+  .cv-flat li { margin-bottom: 0.2mm; }
+  .rh-table th, .rh-table td { padding: 0.9mm 1.6mm; }
+  .rh-section { margin-bottom: 4mm; }
   a { text-decoration: none; color: var(--cv-navy); }
 }
