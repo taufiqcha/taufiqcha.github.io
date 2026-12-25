@@ -166,7 +166,7 @@ function loadPortofolio() {
         gridEl.innerHTML = kelompok[kunci].length
           ? kelompok[kunci].map(renderPortfolioCard).join("")
           : `<p class="loading">Belum ada data.</p>`;
-        batasi(gridEl, 6, label[kunci]);
+        batasi(gridEl, 5, label[kunci]);
         tombolSaring.forEach(t => t.setAttribute("aria-pressed", String(t.dataset.saring === kunci)));
       };
 
