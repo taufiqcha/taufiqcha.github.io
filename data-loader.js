@@ -68,13 +68,8 @@ function renderPortfolioCard(row) {
 function loadPortofolio() {
   const gridEl = document.getElementById("portfolio-grid");
 
-  fetch(SHEETS_CONFIG.portofolio)
-    .then(res => {
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      return res.text();
-    })
-    .then(text => {
-      const rows = parseCSV(text);
+  muatPortofolio()
+    .then(rows => {
       gridEl.innerHTML = rows.length
         ? rows.map(renderPortfolioCard).join("")
         : `<p class="data-loading">Belum ada data portofolio.</p>`;

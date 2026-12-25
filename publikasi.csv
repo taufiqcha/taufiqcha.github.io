@@ -1,10 +1,17 @@
 Tahun,Judul,Venue,Jenis,DOI,Utama,file
-2026,Detecting water contaminants using an electrochemical sensor based on improved Transformer Encoder with Genetic Algorithm,Journal of Water Process Engineering,Jurnal,10.1016/j.jwpe.2026.110111,Ya,
+2027,A Clustering-Seeded Rank-Opposition Crow Search Algorithm for Cloud Workflow Scheduling,International Journal of Intelligent Engineering and Systems,Jurnal,10.22266/ijies2027.0131.89,Tidak,
+2026,RECAPRO: A REcognition and CAlibration PROtocol for machine-learning models in Cd2+ voltammetric water quality sensing,Results in Engineering,Jurnal,10.1016/j.rineng.2026.113541,Ya,
+2026,CALPIR: CALibrated Prediction Intervals and a Rejection rule for machine-learning Cd2+ voltammetry,Chemical Engineering Journal Advances,Jurnal,10.1016/j.ceja.2026.101522,Ya,
+2026,Generative interpolation of voltammetric feature distributions for lead (Pb2+) concentration prediction: A CF-WGI approach with deep learning,Chemical Engineering Journal Advances,Jurnal,10.1016/j.ceja.2026.101565,Tidak,
+2026,Detection of Font and Ink Color Manipulation in Digital Documents Using Hybrid Line Localization and Inter-Word Deviation Analysis,"ICAICTA 2026, Malaysia",Konferensi,10.1109/ICAICTA72237.2026.11811770,Ya,
+2026,SIGMA: An ESP32-Based IoT System for Real-Time Soil Monitoring and Decision Support in Precision Shallot Farming,"ICAICTA 2026, Malaysia",Konferensi,10.1109/ICAICTA72237.2026.11811760,Tidak,
+2026,Cost-Aware Recalibration Scheduling for Low-Cost Electrochemical Air Quality Sensors under Baseline and Sensitivity Drift,"CENIM 2026, Surabaya",Konferensi,,Tidak,
+2026,Detecting water contaminants using an electrochemical sensor based on improved Transformer Encoder with Genetic Algorithm,Journal of Water Process Engineering,Jurnal,10.1016/j.jwpe.2026.110111,Tidak,
 2026,Cross-Attention Feature Fusion network for robust estimation of Cd2+ and Pb2+ in water samples using Cyclic Voltammetry,Chemical Engineering Journal Advances,Jurnal,10.1016/j.ceja.2026.101065,Ya,paper/cross-attention-cd-pb-2026.pdf
 2026,Synthetic noise injection asymmetrically affects machine-learning quantification of Cd2+ and Pb2+ in multi-scan cyclic voltammetry,Chemical Engineering Journal Advances,Jurnal,10.1016/j.ceja.2026.101356,Tidak,
 2026,Machine Learning Prediction of Light Intensity and Aeration Treatment for Microalgae-Based POME Remediation with Edge Inference Evaluation,IAICT 2026,Konferensi,10.1109/IAICT71158.2026.11620915,Tidak,
 2026,A Lightweight Heterogeneous Data Framing Protocol for Real-Time Image and Sensor Transmission in Drone-Based Mobile IoT Systems,ICSMech 2026,Konferensi,10.1109/ICSMech69390.2026.11647136,Tidak,
-2025,Augmented Data Low Confidence (ADLC): A Confidence-Driven Data Augmentation Framework With Ensemble Optimization,IEEE Access,Jurnal,10.1109/ACCESS.2025.3636729,Ya,paper/adlc-2025.pdf
+2025,Augmented Data Low Confidence (ADLC): A Confidence-Driven Data Augmentation Framework With Ensemble Optimization,IEEE Access,Jurnal,10.1109/ACCESS.2025.3636729,Tidak,paper/adlc-2025.pdf
 2025,Metaheuristic Optimized Machine Learning for Real Time Ammonia Prediction in IoT Based POME Bioremediation Systems,BTS-I2C 2025,Konferensi,10.1109/BTS-I2C67944.2025.11399329,Tidak,paper/metaheuristic-ammonia-pome-2025.pdf
 2025,ADASYN-GRU Approach for Enhanced Detection of Heavy Metals in Water Using Electrochemical Sensors,ICoCSETI 2025,Konferensi,10.1109/ICoCSETI63724.2025.11018884,Ya,paper/adasyn-gru-heavy-metals-2025.pdf
 2025,Machine Learning-Based COD Prediction Enhancement in Microalgae Cultivation with POME Using Imputation Techniques,BTS-I2C 2025,Konferensi,10.1109/BTS-I2C67944.2025.11399363,Tidak,paper/cod-prediction-microalgae-pome-2025.pdf
@@ -13,7 +20,7 @@ Tahun,Judul,Venue,Jenis,DOI,Utama,file
 2025,Voltammetry Data for Aquatic Pollutants Detection,"ICoCSETI, Jakarta",Konferensi,10.1109/ICoCSETI63724.2025.11019150,Tidak,paper/voltammetry-dimensionality-reduction-2025.pdf
 2025,Water Quality Sensor Noise Classification based on Drone Movement,"ICoCSETI, Jakarta",Konferensi,10.1109/ICoCSETI63724.2025.11019111,Tidak,paper/water-quality-sensor-noise-drone-2025.pdf
 2025,Integrating Potentiostat Measurements and Ensemble Learning,"IES, Surabaya",Konferensi,10.1109/IES67184.2025.11161184,Tidak,paper/potentiostat-ensemble-learning-2025.pdf
-2024,Clustering Sensor Array - Palm Oil VOC,"ICITEE, Bali",Konferensi,10.1109/ICITEE62483.2024.10808827,Ya,paper/clustering-sensor-array-palm-oil-2024.pdf
+2024,Clustering Sensor Array - Palm Oil VOC,"ICITEE, Bali",Konferensi,10.1109/ICITEE62483.2024.10808827,Tidak,paper/clustering-sensor-array-palm-oil-2024.pdf
 2024,Classification-Based Authentication of Cooking Oil Using Electronic Nose,"BTS-I2C, Jember",Konferensi,10.1109/BTS-I2C63534.2024.10941862,Tidak,paper/cooking-oil-authentication-enose-2024.pdf
 2024,Optimizing Heavy Metal Detection - DNN + GMM,"BTS-I2C, Jember",Konferensi,10.1109/BTS-I2C63534.2024.10941846,Tidak,paper/dnn-gmm-heavy-metal-2024.pdf
 2024,Deep Neural Network (DNN) for Outlier Detection in Heavy Metal Voltammetric Data,"BTS-I2C, Jember",Konferensi,10.1109/BTS-I2C63534.2024.10942294,Tidak,paper/dnn-outlier-heavy-metal-2024.pdf

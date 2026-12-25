@@ -38,3 +38,20 @@ function escapeHtml(str) {
   div.textContent = str || "";
   return div.innerHTML;
 }
+
+function ambilCSV(url) {
+  return fetch(url, { signal: AbortSignal.timeout(15000) }).then(res => {
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return res.text();
+  }).then(parseCSV);
+}
+
+async function muatPortofolio() {
+  const hasil = await Promise.allSettled(
+    [SHEETS_CONFIG.portofolioRepo, SHEETS_CONFIG.portofolio].map(ambilCSV)
+  );
+  const gagal = hasil.filter(h => h.status === "rejected");
+  gagal.forEach(h => console.error("Gagal memuat sumber portofolio:", h.reason));
+  if (gagal.length === hasil.length) throw gagal[0].reason;
+  return hasil.flatMap(h => h.value || []);
+}

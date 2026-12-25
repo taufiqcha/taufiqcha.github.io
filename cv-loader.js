@@ -25,7 +25,7 @@ fetch(SHEETS_CONFIG.publikasi)
          <ol class="cv-pub">${daftar.map(renderCvPub).join("")}</ol>`
       : "";
 
-    const catatan = `<p class="cv-note">Daftar lengkap ${rows.length} publikasi beserta sitasinya tersedia di
+    const catatan = `<p class="cv-note">Daftar lengkap publikasi beserta sitasinya tersedia di
       <a href="https://scholar.google.com/citations?user=u_Vo0gsAAAAJ&hl=id&oi=ao">Google Scholar</a>.</p>`;
 
     document.getElementById("cv-pub-groups").innerHTML =
@@ -48,13 +48,8 @@ function renderKegiatan(row) {
   </div>`;
 }
 
-fetch(SHEETS_CONFIG.portofolio)
-  .then(res => {
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    return res.text();
-  })
-  .then(text => {
-    const rows = parseCSV(text);
+muatPortofolio()
+  .then(rows => {
     document.getElementById("cv-kegiatan-list").innerHTML = rows.map(renderKegiatan).join("");
   })
   .catch(err => {
