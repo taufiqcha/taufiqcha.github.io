@@ -315,6 +315,7 @@ button.pill { font-family: inherit; cursor: pointer; }
 .foto-nav { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-top: 0.75rem; }
 .foto-nav .more { margin-top: 0; }
 .foto-nav .more { white-space: nowrap; }
+.foto-teks { margin-top: 0.75rem; font-weight: 600; }
 .foto-ket { margin-top: 0.9rem; color: var(--text-dim); max-width: 68ch; }
 
 @media (max-width: 520px) {

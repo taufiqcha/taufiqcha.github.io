@@ -85,8 +85,11 @@ function loadPublikasi() {
 }
 
 function fotoPortofolio(row) {
-  const galeri = (row.Galeri || "").split(";").map(s => s.trim()).filter(Boolean);
-  return galeri.length ? galeri : [row.Gambar];
+  const galeri = (row.Galeri || "").split(";").map(s => s.trim()).filter(Boolean).map(butir => {
+    const [src, ...ket] = butir.split("|");
+    return { src: src.trim(), ket: ket.join("|").trim() };
+  });
+  return galeri.length ? galeri : [{ src: row.Gambar, ket: "" }];
 }
 
 function renderPortfolioCard(row, i) {
@@ -110,7 +113,12 @@ let fotoAktif = [];
 let nomorFoto = 0;
 
 function tampilFoto() {
-  document.getElementById("foto-gambar").src = fotoAktif[nomorFoto];
+  const foto = fotoAktif[nomorFoto];
+  const teksEl = document.getElementById("foto-teks");
+  document.getElementById("foto-gambar").src = foto.src;
+  document.getElementById("foto-gambar").alt = foto.ket || document.getElementById("foto-judul").textContent;
+  teksEl.textContent = foto.ket;
+  teksEl.hidden = !foto.ket;
   document.getElementById("foto-hitung").textContent = `Foto ${nomorFoto + 1} dari ${fotoAktif.length}`;
 }
 
@@ -124,7 +132,6 @@ function bukaFoto(row) {
   nomorFoto = 0;
   document.getElementById("foto-judul").textContent = row.Judul;
   document.getElementById("foto-ket").textContent = row.Deskripsi;
-  document.getElementById("foto-gambar").alt = row.Judul;
   document.getElementById("foto-nav").hidden = fotoAktif.length < 2;
   tampilFoto();
   dialogFoto.showModal();
