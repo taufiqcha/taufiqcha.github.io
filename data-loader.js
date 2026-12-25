@@ -2,6 +2,7 @@ function tombolPublikasi(row) {
   const doi = (row.DOI || "").trim();
   const file = (row.File || row.file || "").trim();
   const tombol = [];
+  if (cariKutipan(doi)) tombol.push(`<button type="button" class="pill" data-kutip="${escapeHtml(doi)}" aria-haspopup="dialog" aria-label="Kutip: ${escapeHtml(row.Judul)}">Kutip</button>`);
   if (doi) tombol.push(`<a class="pill" href="https://doi.org/${escapeHtml(doi)}" target="_blank" rel="noopener" title="DOI ${escapeHtml(doi)}">DOI</a>`);
   if (file) tombol.push(`<a class="pill pill-solid" href="${escapeHtml(file)}" target="_blank" rel="noopener">PDF</a>`);
   return tombol.join("");
@@ -41,8 +42,8 @@ function loadPublikasi() {
   const daftarEl = document.getElementById("pub-list");
   const tombolSaring = [...document.querySelectorAll("#pub-saring .tab")];
 
-  ambilCSV(SHEETS_CONFIG.publikasi)
-    .then(semua => {
+  Promise.all([ambilCSV(SHEETS_CONFIG.publikasi), muatKutipan()])
+    .then(([semua]) => {
       const rows = semua.sort((a, b) => (b.Tahun || "").localeCompare(a.Tahun || ""));
       const jenis = awalan => rows.filter(r => (r.Jenis || "").toLowerCase().startsWith(awalan));
       const kelompok = {

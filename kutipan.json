@@ -1,0 +1,1268 @@
+{
+ "10.22266/ijies2027.0131.89": {
+  "jenis": "jurnal",
+  "penulis": [
+   [
+    "Henning Titi",
+    "Ciptaningtyas"
+   ],
+   [
+    "Raden Venantius Hari",
+    "Ginardi"
+   ],
+   [
+    "Ary Mazharuddin",
+    "Shiddiqi"
+   ],
+   [
+    "Annisaa Sri",
+    "Indrawanti"
+   ],
+   [
+    "Ahmad Lam'aul",
+    "Farid"
+   ],
+   [
+    "Sharira",
+    "Saniane"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ]
+  ],
+  "judul": "A Clustering-Seeded Rank-Opposition Crow Search Algorithm for Cloud Workflow Scheduling",
+  "wadah": "International Journal of Intelligent Engineering and Systems",
+  "tahun": "2027",
+  "volume": "20",
+  "nomor": "1",
+  "halaman": "2036-2059",
+  "artikel": "",
+  "penerbit": "The Intelligent Networks and Systems Society",
+  "lokasi": ""
+ },
+ "10.1016/j.rineng.2026.113541": {
+  "jenis": "jurnal",
+  "penulis": [
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Abdullah Faqih",
+    "Septiyanto"
+   ],
+   [
+    "Alya",
+    "Kamilah"
+   ],
+   [
+    "Irfan",
+    "Mirda"
+   ]
+  ],
+  "judul": "RECAPRO: A REcognition and CAlibration PROtocol for machine-learning models in Cd2+ voltammetric water quality sensing",
+  "wadah": "Results in Engineering",
+  "tahun": "2026",
+  "volume": "32",
+  "nomor": "",
+  "halaman": "",
+  "artikel": "113541",
+  "penerbit": "Elsevier BV",
+  "lokasi": ""
+ },
+ "10.1016/j.ceja.2026.101522": {
+  "jenis": "jurnal",
+  "penulis": [
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Alya",
+    "Kamilah"
+   ],
+   [
+    "Irfan",
+    "Mirda"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Ratih Nur Esti",
+    "Anggraini"
+   ],
+   [
+    "Sholiq",
+    "Sholiq"
+   ],
+   [
+    "Agus Tri",
+    "Haryono"
+   ]
+  ],
+  "judul": "CALPIR: CALibrated Prediction Intervals and a Rejection rule for machine-learning Cd2+ voltammetry",
+  "wadah": "Chemical Engineering Journal Advances",
+  "tahun": "2026",
+  "volume": "28",
+  "nomor": "",
+  "halaman": "",
+  "artikel": "101522",
+  "penerbit": "Elsevier BV",
+  "lokasi": ""
+ },
+ "10.1016/j.ceja.2026.101565": {
+  "jenis": "jurnal",
+  "penulis": [
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Wahyu Prasetyo",
+    "Utomo"
+   ],
+   [
+    "Fadlilatul",
+    "Taufany"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Sholiq",
+    "Sholiq"
+   ],
+   [
+    "Ratih Nur Esti",
+    "Anggraini"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Alya",
+    "Kamilah"
+   ]
+  ],
+  "judul": "Generative interpolation of voltammetric feature distributions for lead (Pb2+) concentration prediction: A CF-WGI approach with deep learning",
+  "wadah": "Chemical Engineering Journal Advances",
+  "tahun": "2026",
+  "volume": "28",
+  "nomor": "",
+  "halaman": "",
+  "artikel": "101565",
+  "penerbit": "Elsevier BV",
+  "lokasi": ""
+ },
+ "10.1109/icaicta72237.2026.11811770": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Henning Titi",
+    "Ciptaningtyas"
+   ],
+   [
+    "Gagatsatya",
+    "Adiatmaja"
+   ],
+   [
+    "Abdullah Faqih",
+    "Septiyanto"
+   ],
+   [
+    "Irfan",
+    "Mirda"
+   ]
+  ],
+  "judul": "Detection of Font and Ink Color Manipulation in Digital Documents Using Hybrid Line Localization and Inter-Word Deviation Analysis",
+  "wadah": "2026 13th International Conference on Advanced Informatics: Concepts, Theory and Applications (ICAICTA)",
+  "tahun": "2026",
+  "volume": "",
+  "nomor": "",
+  "halaman": "1-6",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Kampar, Perak, Malaysia"
+ },
+ "10.1109/icaicta72237.2026.11811760": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Henning Titi",
+    "Ciptaningtyas"
+   ],
+   [
+    "Fuad Dary",
+    "Rosyadi"
+   ],
+   [
+    "Ridho Rahman",
+    "Hariadi"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Farand",
+    "Febriansyah"
+   ],
+   [
+    "Dani Wahyu Anak",
+    "Ary"
+   ],
+   [
+    "Nisrina Atiqah Dwiputri",
+    "Ridzki"
+   ],
+   [
+    "Malvin Putra",
+    "Rismahardian"
+   ],
+   [
+    "Veri",
+    "Rahman"
+   ]
+  ],
+  "judul": "SIGMA: An ESP32-Based IoT System for Real-Time Soil Monitoring and Decision Support in Precision Shallot Farming",
+  "wadah": "2026 13th International Conference on Advanced Informatics: Concepts, Theory and Applications (ICAICTA)",
+  "tahun": "2026",
+  "volume": "",
+  "nomor": "",
+  "halaman": "1-6",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Kampar, Perak, Malaysia"
+ },
+ "10.1016/j.jwpe.2026.110111": {
+  "jenis": "jurnal",
+  "penulis": [
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Wahyu Prasetyo",
+    "Utomo"
+   ],
+   [
+    "Fadlilatul",
+    "Taufany"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Shoffi Izza",
+    "Sabilla"
+   ],
+   [
+    "Sang-Seok",
+    "Lee"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Ruri Agung",
+    "Wahyuono"
+   ],
+   [
+    "Rini",
+    "Handayani"
+   ],
+   [
+    "Mohamad Almas",
+    "Prakasa"
+   ]
+  ],
+  "judul": "Detecting water contaminants using an electrochemical sensor based on improved Transformer Encoder with Genetic Algorithm",
+  "wadah": "Journal of Water Process Engineering",
+  "tahun": "2026",
+  "volume": "87",
+  "nomor": "",
+  "halaman": "",
+  "artikel": "110111",
+  "penerbit": "Elsevier BV",
+  "lokasi": ""
+ },
+ "10.1016/j.ceja.2026.101065": {
+  "jenis": "jurnal",
+  "penulis": [
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Wahyu Prasetyo",
+    "Utomo"
+   ],
+   [
+    "Fadlilatul",
+    "Taufany"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Alya",
+    "Kamilah"
+   ],
+   [
+    "Rini",
+    "Handayani"
+   ],
+   [
+    "Sang-Seok",
+    "Lee"
+   ],
+   [
+    "A. Min",
+    "Tjoa"
+   ],
+   [
+    "Arif Abdullah",
+    "Sagran"
+   ]
+  ],
+  "judul": "Cross-Attention Feature Fusion network for robust estimation of Cd2+ and Pb2+ in water samples using Cyclic Voltammetry",
+  "wadah": "Chemical Engineering Journal Advances",
+  "tahun": "2026",
+  "volume": "26",
+  "nomor": "",
+  "halaman": "",
+  "artikel": "101065",
+  "penerbit": "Elsevier BV",
+  "lokasi": ""
+ },
+ "10.1016/j.ceja.2026.101356": {
+  "jenis": "jurnal",
+  "penulis": [
+   [
+    "Alya",
+    "Kamilah"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Fadlilatul",
+    "Taufany"
+   ],
+   [
+    "Arif Abdullah",
+    "Sagran"
+   ],
+   [
+    "Sang-Seok",
+    "Lee"
+   ]
+  ],
+  "judul": "Synthetic noise injection asymmetrically affects machine-learning quantification of Cd2+ and Pb2+ in multi-scan cyclic voltammetry",
+  "wadah": "Chemical Engineering Journal Advances",
+  "tahun": "2026",
+  "volume": "27",
+  "nomor": "",
+  "halaman": "",
+  "artikel": "101356",
+  "penerbit": "Elsevier BV",
+  "lokasi": ""
+ },
+ "10.1109/iaict71158.2026.11620915": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Irfan",
+    "Mirda"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Atika",
+    "Afriani"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Abdullah",
+    "Faqih Septiyanto"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Sang-Seok",
+    "Lee"
+   ]
+  ],
+  "judul": "Machine Learning Prediction of Light Intensity and Aeration Treatment for Microalgae-Based POME Remediation with Edge Inference Evaluation",
+  "wadah": "2026 IEEE International Conference on Industry 4.0, Artificial Intelligence, and Communications Technology (IAICT)",
+  "tahun": "2026",
+  "volume": "",
+  "nomor": "",
+  "halaman": "603-608",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Bali, Indonesia"
+ },
+ "10.1109/icsmech69390.2026.11647136": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Irfan",
+    "Mirda"
+   ],
+   [
+    "Fahmi Anhar",
+    "Fawwaddin"
+   ],
+   [
+    "Nicholas Abel",
+    "Nathaniel"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Atika",
+    "Afriani"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Abdullah Faqih",
+    "Septiyanto"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Sang-Seok",
+    "Lee"
+   ]
+  ],
+  "judul": "A Lightweight Heterogeneous Data Framing Protocol for Real-Time Image and Sensor Transmission in Drone-Based Mobile IoT Systems",
+  "wadah": "2026 2nd International Conference on Smart Mechatronics (ICSMech)",
+  "tahun": "2026",
+  "volume": "",
+  "nomor": "",
+  "halaman": "1-6",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Bandung, Indonesia"
+ },
+ "10.1109/access.2025.3636729": {
+  "jenis": "jurnal",
+  "penulis": [
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Shoffi Izza",
+    "Sabilla"
+   ],
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Irfan",
+    "Mirda"
+   ],
+   [
+    "Joko",
+    "Siswantoro"
+   ]
+  ],
+  "judul": "Augmented Data Low Confidence (ADLC): A Confidence-Driven Data Augmentation Framework With Ensemble Optimization for Enhanced Machine Learning Performance",
+  "wadah": "IEEE Access",
+  "tahun": "2025",
+  "volume": "13",
+  "nomor": "",
+  "halaman": "201439-201459",
+  "artikel": "",
+  "penerbit": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "lokasi": ""
+ },
+ "10.1109/bts-i2c67944.2025.11399329": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Irfan",
+    "Mirda"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Atika",
+    "Afriani"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Abdullah",
+    "Faqih Septiyanto"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Sang-Seok",
+    "Lee"
+   ]
+  ],
+  "judul": "Metaheuristic Optimized Machine Learning for Real Time Ammonia Prediction in IoT Based POME Bioremediation Systems",
+  "wadah": "2025 2nd Beyond Technology Summit on Informatics International Conference (BTS-I2C)",
+  "tahun": "2025",
+  "volume": "",
+  "nomor": "",
+  "halaman": "447-452",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Jember, East Java, Indonesia"
+ },
+ "10.1109/icocseti63724.2025.11018884": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ]
+  ],
+  "judul": "ADASYN-GRU Approach for Enhanced Detection of Heavy Metals in Water Using Electrochemical Sensors",
+  "wadah": "2025 International Conference on Computer Sciences, Engineering, and Technology Innovation (ICoCSETI)",
+  "tahun": "2025",
+  "volume": "",
+  "nomor": "",
+  "halaman": "768-773",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Jakarta, Indonesia"
+ },
+ "10.1109/bts-i2c67944.2025.11399363": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Irfan",
+    "Mirda"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Atika",
+    "Afriani"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Abdullah",
+    "Faqih Septiyanto"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Sang-Seok",
+    "Lee"
+   ]
+  ],
+  "judul": "Machine Learning-Based COD Prediction Enhancement in Microalgae Cultivation with POME Using Imputation Techniques",
+  "wadah": "2025 2nd Beyond Technology Summit on Informatics International Conference (BTS-I2C)",
+  "tahun": "2025",
+  "volume": "",
+  "nomor": "",
+  "halaman": "453-458",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Jember, East Java, Indonesia"
+ },
+ "10.1109/bts-i2c67944.2025.11399323": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Alya",
+    "Kamilah"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Abdullah",
+    "Faqih Septiyanto"
+   ],
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Taufiq",
+    "Choirul Amri"
+   ],
+   [
+    "Aziz",
+    "Fajar"
+   ],
+   [
+    "Siti Halimah",
+    "Larekeng"
+   ],
+   [
+    "Muhammad Suzuri",
+    "Hitam Dean"
+   ]
+  ],
+  "judul": "Analysis of Pollutant Exposure and Toxicological Risk in Aquatic Species Using Knowledge Graphs with Louvain Community Detection",
+  "wadah": "2025 2nd Beyond Technology Summit on Informatics International Conference (BTS-I2C)",
+  "tahun": "2025",
+  "volume": "",
+  "nomor": "",
+  "halaman": "84-89",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Jember, East Java, Indonesia"
+ },
+ "10.1109/icaitech66481.2025.11387248": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Alya",
+    "Kamilah"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Abdullah Faqih",
+    "Septiyanto"
+   ],
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Muhammad Suzuri Hitam",
+    "Dean"
+   ]
+  ],
+  "judul": "Enhancing Machine Learning Classification of Cadmium and Lead Using DWT Adaptive filter Based Artifact Reduction",
+  "wadah": "2025 International Conference on Artificial Intelligence and Technological Solutions (ICAITech)",
+  "tahun": "2025",
+  "volume": "",
+  "nomor": "",
+  "halaman": "287-292",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Palembang, Indonesia"
+ },
+ "10.1109/icocseti63724.2025.11019150": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Fadlilatul",
+    "Taufany"
+   ],
+   [
+    "Sang-Seok",
+    "Lee"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Shoffi Izza",
+    "Sabilla"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Ruri",
+    "Agung Wahyuono"
+   ]
+  ],
+  "judul": "Voltammetry Data for Aquatic Pollutants Detection: A Comparative Study of Dimensionality Reduction Techniques",
+  "wadah": "2025 International Conference on Computer Sciences, Engineering, and Technology Innovation (ICoCSETI)",
+  "tahun": "2025",
+  "volume": "",
+  "nomor": "",
+  "halaman": "329-333",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Jakarta, Indonesia"
+ },
+ "10.1109/icocseti63724.2025.11019111": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Irfan",
+    "Mirda"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Abdullah",
+    "Faqih Septiyanto"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Fadlilatul",
+    "Taufany"
+   ]
+  ],
+  "judul": "Water Quality Sensor Noise Classification based on Drone Movement using Machine Learning",
+  "wadah": "2025 International Conference on Computer Sciences, Engineering, and Technology Innovation (ICoCSETI)",
+  "tahun": "2025",
+  "volume": "",
+  "nomor": "",
+  "halaman": "864-869",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Jakarta, Indonesia"
+ },
+ "10.1109/ies67184.2025.11161184": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Wahyu Prasetyo",
+    "Utomo"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ]
+  ],
+  "judul": "Integrating Potentiostat Measurements and Ensemble Learning for Water Pollution Estimation",
+  "wadah": "2025 International Electronics Symposium (IES)",
+  "tahun": "2025",
+  "volume": "",
+  "nomor": "",
+  "halaman": "681-686",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Surabaya, Indonesia"
+ },
+ "10.1109/icitee62483.2024.10808827": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Taufiq",
+    "Choirul Amri"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Rizqy",
+    "Ahsana Putri"
+   ]
+  ],
+  "judul": "Clustering in A Sensor Array System Based on The Distribution of Volatile Compounds from Palm Oil Using Electronic Nose",
+  "wadah": "2024 16th International Conference on Information Technology and Electrical Engineering (ICITEE)",
+  "tahun": "2024",
+  "volume": "",
+  "nomor": "",
+  "halaman": "189-194",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Bali, Indonesia"
+ },
+ "10.1109/bts-i2c63534.2024.10941862": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Irfan",
+    "Mirda"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Abdullah Faqih",
+    "Septiyanto"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Shoffi Izza",
+    "Sabilla"
+   ],
+   [
+    "Fadlilatul",
+    "Taufany"
+   ]
+  ],
+  "judul": "Classification-Based Authentication between Fresh Cooking Oil and Bleached Waste Cooking Oil Using an Electronic Nose",
+  "wadah": "2024 Beyond Technology Summit on Informatics International Conference (BTS-I2C)",
+  "tahun": "2024",
+  "volume": "",
+  "nomor": "",
+  "halaman": "404-409",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Jember, East Java, Indonesia"
+ },
+ "10.1109/bts-i2c63534.2024.10941846": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Alya",
+    "Kamilah"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Abdullah Faqih",
+    "Septiyanto"
+   ],
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Fadlilatul",
+    "Taufany"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Shoffi Izza",
+    "Sabilla"
+   ]
+  ],
+  "judul": "Optimizing Heavy Metal Detection with Deep Neural Networks and Gaussian Mixture Clustering in Voltammetric Data",
+  "wadah": "2024 Beyond Technology Summit on Informatics International Conference (BTS-I2C)",
+  "tahun": "2024",
+  "volume": "",
+  "nomor": "",
+  "halaman": "642-646",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Jember, East Java, Indonesia"
+ },
+ "10.1109/bts-i2c63534.2024.10942294": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Alya",
+    "Kamilah"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ],
+   [
+    "Abdullah Faqih",
+    "Septiyanto"
+   ],
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Fadlilatul",
+    "Taufany"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Shoffi Izza",
+    "Sabilla"
+   ]
+  ],
+  "judul": "Deep Neural Network (DNN) for Outlier Detection in Heavy Metal Voltammetric Data",
+  "wadah": "2024 Beyond Technology Summit on Informatics International Conference (BTS-I2C)",
+  "tahun": "2024",
+  "volume": "",
+  "nomor": "",
+  "halaman": "415-420",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Jember, East Java, Indonesia"
+ },
+ "10.1109/bts-i2c63534.2024.10942213": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Sang-Seok",
+    "Lee"
+   ],
+   [
+    "Hilmy",
+    "Rahman"
+   ],
+   [
+    "Gregorius Edo Satriatama",
+    "Setiawan"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Agus Tri",
+    "Haryono"
+   ],
+   [
+    "Fadlilatul",
+    "Taufany"
+   ]
+  ],
+  "judul": "Lead (Pb) Contaminant Measurement on Distilled Water Using Hybrid Sensors and Linear Regression",
+  "wadah": "2024 Beyond Technology Summit on Informatics International Conference (BTS-I2C)",
+  "tahun": "2024",
+  "volume": "",
+  "nomor": "",
+  "halaman": "274-279",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Jember, East Java, Indonesia"
+ },
+ "10.1109/icmeralda60125.2023.10458165": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Rizqy Ahsana",
+    "Putri"
+   ],
+   [
+    "Umi Laili",
+    "Yuhana"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ]
+  ],
+  "judul": "K-Means and Feature Selection Mechanism to Improve Performance of Clustering User Stories in Agile Development",
+  "wadah": "2023 International Conference on Modeling & E-Information Research, Artificial Learning and Digital Applications (ICMERALDA)",
+  "tahun": "2023",
+  "volume": "",
+  "nomor": "",
+  "halaman": "39-43",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Karawang, Indonesia"
+ },
+ "10.1109/icaiic57133.2023.10067110": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Rifqi",
+    "Abdillah"
+   ],
+   [
+    "Faris Atoil",
+    "Haq"
+   ],
+   [
+    "Abdullah Faqih",
+    "Septiyanto"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ]
+  ],
+  "judul": "Filter Validation for Detecting Outliers of Photoplethysmograph Data",
+  "wadah": "2023 International Conference on Artificial Intelligence in Information and Communication (ICAIIC)",
+  "tahun": "2023",
+  "volume": "",
+  "nomor": "",
+  "halaman": "12-17",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Bali, Indonesia"
+ },
+ "10.1109/icaiic57133.2023.10067116": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Faris Atoil",
+    "Haq"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Rifqi",
+    "Abdillah"
+   ],
+   [
+    "Taufiq Choirul",
+    "Amri"
+   ],
+   [
+    "Abdullah Faqih",
+    "Septiyanto"
+   ],
+   [
+    "Kelly Rossa",
+    "Sungkono"
+   ]
+  ],
+  "judul": "Feature Selection of Photoplethysmograph Data in Machine Learning",
+  "wadah": "2023 International Conference on Artificial Intelligence in Information and Communication (ICAIIC)",
+  "tahun": "2023",
+  "volume": "",
+  "nomor": "",
+  "halaman": "315-320",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Bali, Indonesia"
+ },
+ "10.1109/icaiic57133.2023.10066966": {
+  "jenis": "konferensi",
+  "penulis": [
+   [
+    "Rifqi",
+    "Abdillah"
+   ],
+   [
+    "Riyanarto",
+    "Sarno"
+   ],
+   [
+    "Taufiq",
+    "Choirul Amri"
+   ],
+   [
+    "Faris",
+    "Atoil Haq"
+   ],
+   [
+    "Kelly",
+    "Rossa Sungkono"
+   ],
+   [
+    "Dwi",
+    "Sunaryono"
+   ]
+  ],
+  "judul": "Clustering of Photoplethysmography Data Signals for Developing Noise Filters",
+  "wadah": "2023 International Conference on Artificial Intelligence in Information and Communication (ICAIIC)",
+  "tahun": "2023",
+  "volume": "",
+  "nomor": "",
+  "halaman": "303-308",
+  "artikel": "",
+  "penerbit": "IEEE",
+  "lokasi": "Bali, Indonesia"
+ }
+}

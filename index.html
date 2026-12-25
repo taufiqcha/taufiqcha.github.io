@@ -214,7 +214,7 @@
 <section id="publikasi" class="section">
   <div class="wrap">
     <h2>Publikasi</h2>
-    <p class="section-desc">Artikel jurnal dan makalah konferensi. Pilih kelompok untuk melihat daftar lengkapnya.</p>
+    <p class="section-desc">Artikel jurnal dan makalah konferensi. Pilih kelompok untuk melihat daftar lengkapnya, atau tekan Kutip untuk menyalin sitasi dalam gaya APA, IEEE, atau BibTeX.</p>
     <div class="tabs" id="pub-saring" role="group" aria-label="Saring publikasi">
       <button type="button" class="tab" data-saring="sorotan" aria-pressed="true">Sorotan</button>
       <button type="button" class="tab" data-saring="jurnal" aria-pressed="false">Jurnal</button>
@@ -540,8 +540,26 @@
   <div class="copyright">Copyright &copy; 2026 Taufiq Choirul Amri</div>
 </footer>
 
+<dialog id="kutip" class="kutip" aria-labelledby="kutip-judul">
+  <div class="kutip-isi">
+    <h2 id="kutip-judul">Kutip publikasi</h2>
+    <div class="tabs" role="group" aria-label="Gaya kutipan">
+      <button type="button" class="tab" data-gaya="apa" aria-pressed="true">APA</button>
+      <button type="button" class="tab" data-gaya="ieee" aria-pressed="false">IEEE</button>
+      <button type="button" class="tab" data-gaya="bibtex" aria-pressed="false">BibTeX</button>
+    </div>
+    <div class="kutip-teks" id="kutip-teks" tabindex="0"></div>
+    <div class="kutip-aksi">
+      <button type="button" class="more utama" id="kutip-salin">Salin</button>
+      <button type="button" class="more" id="kutip-tutup">Tutup</button>
+      <span class="kutip-status" id="kutip-status" role="status"></span>
+    </div>
+  </div>
+</dialog>
+
 <script src="csv.js"></script>
 <script src="sheets-config.js"></script>
+<script src="kutipan.js"></script>
 <script src="data-loader.js"></script>
 
 </body>

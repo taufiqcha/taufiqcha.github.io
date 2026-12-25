@@ -284,6 +284,23 @@ h2::after { content: ""; display: block; width: 3rem; height: 4px; border-radius
 
 .copyright { border-top: 1px solid rgba(255, 255, 255, 0.16); padding: 1.1rem 0; font-size: 0.875rem; color: rgba(255, 255, 255, 0.72); text-align: center; }
 
+/* Jendela kutipan */
+
+button.pill { font-family: inherit; cursor: pointer; }
+
+.kutip { width: min(640px, calc(100vw - 2rem)); margin: auto; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+.kutip::backdrop { background: rgba(8, 16, 32, 0.6); }
+.kutip-isi { padding: 1.5rem; }
+.kutip h2 { font-size: 1.25rem; margin: 0; padding: 0; }
+.kutip h2::after { display: none; }
+.kutip .tabs { margin: 1rem 0; }
+.kutip-teks { max-height: 50vh; overflow: auto; padding: 1rem; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-alt); line-height: 1.6; overflow-wrap: anywhere; }
+.kutip-teks.kode { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.875rem; white-space: pre-wrap; }
+.kutip-aksi { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 1rem; }
+.kutip-aksi .more { margin-top: 0; }
+.more.utama { background: var(--on); border-color: var(--on); color: var(--on-text); }
+.kutip-status { color: var(--text-dim); font-size: 0.875rem; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .card-img img { transition: none; }
