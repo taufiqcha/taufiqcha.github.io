@@ -278,7 +278,7 @@ body:not(.versi-kegiatan) .cv-only-kegiatan { display: none; }
 .rh-table tbody tr { break-inside: avoid; }
 
 .rh-table td:first-child { white-space: nowrap; }
-.rh-t-mengajar td:first-child { white-space: normal; }
+.rh-t-mengajar td:first-child, .rh-t-konferensi td:first-child { white-space: normal; }
 
 .rh-t-pendidikan th:nth-child(1) { width: 17%; }
 .rh-t-pendidikan th:nth-child(2) { width: 15%; }
@@ -300,7 +300,7 @@ body:not(.versi-kegiatan) .cv-only-kegiatan { display: none; }
 .rh-t-jurnal th:nth-child(1) { width: 7%; }
 .rh-t-jurnal th:nth-child(2) { width: 66%; }
 
-.rh-t-konferensi th:nth-child(1) { width: 10%; }
+.rh-t-konferensi th:nth-child(1) { width: 15%; }
 
 .rh-t-penghargaan th:nth-child(1) { width: 8%; }
 .rh-t-penghargaan th:nth-child(2) { width: 62%; }
@@ -341,8 +341,8 @@ body:not(.versi-kegiatan) .cv-only-kegiatan { display: none; }
     padding: 0;
     box-shadow: none;
   }
-  .cv-section { break-inside: auto; margin-bottom: 2.8mm; }
-  .cv-section > h2 { break-after: avoid; margin-bottom: 2mm; }
+  .cv-section { break-inside: auto; margin-bottom: 2.3mm; }
+  .cv-section > h2 { break-after: avoid; margin-bottom: 1.5mm; }
   .cv-subhead { break-after: avoid; margin: 2mm 0 0.9mm; }
   .cv-entry { margin-bottom: 1.5mm; }
   .cv-cols { columns: 3; column-gap: 5mm; }

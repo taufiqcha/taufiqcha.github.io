@@ -1,6 +1,6 @@
 function pisahVenue(venue) {
-  const bagian = (venue || "").split(",").map(s => s.trim());
-  return { nama: bagian[0] || "", kota: bagian[1] || "" };
+  const [nama, ...kota] = (venue || "").split(",").map(s => s.trim());
+  return { nama, kota: kota.join(", ") };
 }
 
 function barisJurnal(row) {
