@@ -300,7 +300,7 @@ body:not(.versi-kegiatan) .cv-only-kegiatan { display: none; }
 .rh-t-jurnal th:nth-child(1) { width: 7%; }
 .rh-t-jurnal th:nth-child(2) { width: 66%; }
 
-.rh-t-konferensi th:nth-child(1) { width: 15%; }
+.rh-t-konferensi th:nth-child(1) { width: 18%; }
 
 .rh-t-penghargaan th:nth-child(1) { width: 8%; }
 .rh-t-penghargaan th:nth-child(2) { width: 62%; }
