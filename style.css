@@ -156,9 +156,8 @@ h2::after { content: ""; display: block; width: 3rem; height: 4px; border-radius
 .t-title { font-size: 1.0625rem; font-weight: 600; line-height: 1.4; }
 .t-meta { color: var(--text-dim); font-size: 0.9375rem; }
 
-.group-label { font-size: 0.875rem; font-weight: 700; color: var(--text-dim); margin: 1.1rem 0 0.35rem; }
 
-.plain { list-style: none; }
+.plain { list-style: none; margin-top: 0.6rem; }
 .plain li { padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
 .plain li:last-child { border-bottom: none; }
 
