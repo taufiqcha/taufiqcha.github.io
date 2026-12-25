@@ -341,5 +341,6 @@ body:not(.versi-kegiatan) .cv-only-kegiatan { display: none; }
   .cv-section > h2 { break-after: avoid; margin-bottom: 2mm; }
   .cv-subhead { break-after: avoid; margin: 2mm 0 0.9mm; }
   .cv-entry { margin-bottom: 1.5mm; }
+  .cv-cols { columns: 3; column-gap: 5mm; }
   a { text-decoration: none; color: var(--cv-navy); }
 }
