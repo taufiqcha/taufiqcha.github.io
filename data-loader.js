@@ -71,8 +71,15 @@ function loadPortofolio() {
   muatPortofolio()
     .then(rows => {
       gridEl.innerHTML = rows.length
-        ? rows.map(renderPortfolioCard).join("")
+        ? rows.slice(0, 6).map(renderPortfolioCard).join("")
         : `<p class="data-loading">Belum ada data portofolio.</p>`;
+
+      const lainnya = rows.slice(6);
+      if (lainnya.length) {
+        document.getElementById("portfolio-grid-lainnya").innerHTML = lainnya.map(renderPortfolioCard).join("");
+        document.getElementById("portfolio-lainnya-summary").textContent = `Kegiatan lainnya (${lainnya.length})`;
+        document.getElementById("portfolio-lainnya-wrap").style.display = "";
+      }
     })
     .catch(err => {
       gridEl.innerHTML = `<p class="data-loading">Gagal memuat portofolio. Cek koneksi atau URL sheet.</p>`;

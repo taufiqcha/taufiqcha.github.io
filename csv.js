@@ -40,7 +40,7 @@ function escapeHtml(str) {
 }
 
 function ambilCSV(url) {
-  return fetch(url, { signal: AbortSignal.timeout(15000) }).then(res => {
+  return fetch(url, { signal: AbortSignal.timeout(6000) }).then(res => {
     if (!res.ok) throw new Error("HTTP " + res.status);
     return res.text();
   }).then(parseCSV);
