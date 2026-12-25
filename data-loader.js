@@ -90,23 +90,39 @@ function renderPortfolioCard(row) {
     <div class="card-body">
       <h3>${escapeHtml(row.Judul)}</h3>
       <p>${escapeHtml(row.Deskripsi)}</p>
-      <a href="${escapeHtml(row.Link)}" target="_blank" rel="noopener">Lihat liputan &rarr;</a>
+      ${(row.Link || "").trim() ? `<a href="${escapeHtml(row.Link.trim())}" target="_blank" rel="noopener">Lihat liputan &rarr;</a>` : ""}
     </div>
   </article>`;
 }
 
 function loadPortofolio() {
   const gridEl = document.getElementById("portfolio-grid");
+  const tombolSaring = [...document.querySelectorAll("#porto-saring .tab")];
 
   muatPortofolio()
     .then(rows => {
-      gridEl.innerHTML = rows.length
-        ? rows.map(renderPortfolioCard).join("")
-        : `<p class="loading">Belum ada data kegiatan.</p>`;
-      batasi(gridEl, 6, "kegiatan");
+      const alat = r => (r.Jenis || "").trim().toLowerCase() === "alat";
+      const kelompok = { semua: rows, alat: rows.filter(alat), kegiatan: rows.filter(r => !alat(r)) };
+      const label = { semua: "portofolio", alat: "alat", kegiatan: "kegiatan" };
+
+      const tampil = kunci => {
+        const tombolLama = gridEl.nextElementSibling;
+        if (tombolLama && tombolLama.classList.contains("more")) tombolLama.remove();
+        gridEl.innerHTML = kelompok[kunci].length
+          ? kelompok[kunci].map(renderPortfolioCard).join("")
+          : `<p class="loading">Belum ada data.</p>`;
+        batasi(gridEl, 6, label[kunci]);
+        tombolSaring.forEach(t => t.setAttribute("aria-pressed", String(t.dataset.saring === kunci)));
+      };
+
+      tombolSaring.forEach(t => {
+        t.textContent += ` (${kelompok[t.dataset.saring].length})`;
+        t.addEventListener("click", () => tampil(t.dataset.saring));
+      });
+      tampil("semua");
     })
     .catch(err => {
-      gridEl.innerHTML = `<p class="loading">Gagal memuat kegiatan.</p>`;
+      gridEl.innerHTML = `<p class="loading">Gagal memuat portofolio.</p>`;
       console.error("Gagal memuat portofolio:", err);
     });
 }

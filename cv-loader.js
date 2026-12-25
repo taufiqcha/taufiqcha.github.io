@@ -50,7 +50,7 @@ function renderKegiatan(row) {
 
 muatPortofolio()
   .then(rows => {
-    document.getElementById("cv-kegiatan-list").innerHTML = rows.map(renderKegiatan).join("");
+    document.getElementById("cv-kegiatan-list").innerHTML = rows.filter(r => (r.Jenis || "").trim().toLowerCase() !== "alat").map(renderKegiatan).join("");
   })
   .catch(err => {
     document.getElementById("cv-kegiatan-list").innerHTML =
