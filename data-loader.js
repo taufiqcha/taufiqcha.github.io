@@ -84,16 +84,61 @@ function loadPublikasi() {
     });
 }
 
-function renderPortfolioCard(row) {
+function fotoPortofolio(row) {
+  const galeri = (row.Galeri || "").split(";").map(s => s.trim()).filter(Boolean);
+  return galeri.length ? galeri : [row.Gambar];
+}
+
+function renderPortfolioCard(row, i) {
+  const link = (row.Link || "").trim();
+  const jumlah = fotoPortofolio(row).length;
+  const aksi = link
+    ? `<a class="card-aksi" href="${escapeHtml(link)}" target="_blank" rel="noopener" aria-label="Lihat liputan: ${escapeHtml(row.Judul)}">Lihat liputan &rarr;</a>`
+    : `<button type="button" class="card-aksi" data-foto="${i}" aria-haspopup="dialog" aria-label="Lihat foto: ${escapeHtml(row.Judul)}">Lihat foto${jumlah > 1 ? ` (${jumlah})` : ""} &rarr;</button>`;
   return `<article class="card">
     <div class="card-img"><img src="${escapeHtml(row.Gambar)}" alt="" loading="lazy"></div>
     <div class="card-body">
       <h3>${escapeHtml(row.Judul)}</h3>
       <p>${escapeHtml(row.Deskripsi)}</p>
-      ${(row.Link || "").trim() ? `<a href="${escapeHtml(row.Link.trim())}" target="_blank" rel="noopener">Lihat liputan &rarr;</a>` : ""}
+      ${aksi}
     </div>
   </article>`;
 }
+
+const dialogFoto = document.getElementById("foto");
+let fotoAktif = [];
+let nomorFoto = 0;
+
+function tampilFoto() {
+  document.getElementById("foto-gambar").src = fotoAktif[nomorFoto];
+  document.getElementById("foto-hitung").textContent = `Foto ${nomorFoto + 1} dari ${fotoAktif.length}`;
+}
+
+function geserFoto(langkah) {
+  nomorFoto = (nomorFoto + langkah + fotoAktif.length) % fotoAktif.length;
+  tampilFoto();
+}
+
+function bukaFoto(row) {
+  fotoAktif = fotoPortofolio(row);
+  nomorFoto = 0;
+  document.getElementById("foto-judul").textContent = row.Judul;
+  document.getElementById("foto-ket").textContent = row.Deskripsi;
+  document.getElementById("foto-gambar").alt = row.Judul;
+  document.getElementById("foto-nav").hidden = fotoAktif.length < 2;
+  tampilFoto();
+  dialogFoto.showModal();
+}
+
+document.getElementById("foto-sebelum").addEventListener("click", () => geserFoto(-1));
+document.getElementById("foto-berikut").addEventListener("click", () => geserFoto(1));
+document.getElementById("foto-tutup").addEventListener("click", () => dialogFoto.close());
+dialogFoto.addEventListener("click", e => { if (e.target === dialogFoto) dialogFoto.close(); });
+dialogFoto.addEventListener("keydown", e => {
+  if (fotoAktif.length < 2) return;
+  if (e.key === "ArrowLeft") geserFoto(-1);
+  if (e.key === "ArrowRight") geserFoto(1);
+});
 
 function loadPortofolio() {
   const gridEl = document.getElementById("portfolio-grid");
@@ -105,7 +150,10 @@ function loadPortofolio() {
       const kelompok = { semua: rows, alat: rows.filter(alat), kegiatan: rows.filter(r => !alat(r)) };
       const label = { semua: "portofolio", alat: "alat", kegiatan: "kegiatan" };
 
+      let tertampil = [];
+
       const tampil = kunci => {
+        tertampil = kelompok[kunci];
         const tombolLama = gridEl.nextElementSibling;
         if (tombolLama && tombolLama.classList.contains("more")) tombolLama.remove();
         gridEl.innerHTML = kelompok[kunci].length
@@ -118,6 +166,10 @@ function loadPortofolio() {
       tombolSaring.forEach(t => {
         t.textContent += ` (${kelompok[t.dataset.saring].length})`;
         t.addEventListener("click", () => tampil(t.dataset.saring));
+      });
+      gridEl.addEventListener("click", e => {
+        const tombol = e.target.closest("[data-foto]");
+        if (tombol) bukaFoto(tertampil[Number(tombol.dataset.foto)]);
       });
       tampil("semua");
     })
